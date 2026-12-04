@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-04T07:41:45.835Z",
+      "updated": "2026-12-04T16:47:53.488Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1362,7 +1362,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-02T13:12:11.861Z",
+      "updated": "2026-12-04T17:42:02.847Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p_sharecode",
-      "url": "https://bursamy.vercel.app",
+      "url": "https://bursamy-my-ketapang.vercel.app",
       "title": "Sharecode",
       "tag": "Vercel",
       "desc": "Share-code web app.",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-04T06:51:46.714Z",
+      "updated": "2026-12-04T19:55:56.790Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-03T21:52:35Z",
+      "updated": "2026-12-04T19:55:46Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1931,7 +1931,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-03T12:49:25Z",
+      "updated": "2026-12-04T16:23:23Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2085,7 +2085,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-04T06:03:59.529Z",
+      "updated": "2026-12-04T09:02:43.285Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2096,5 +2096,5 @@
       ]
     }
   ],
-  "_synced": "2026-12-04T07:58:40.606Z"
+  "_synced": "2026-12-04T20:55:05.880Z"
 }
