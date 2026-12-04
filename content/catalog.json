@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-02T13:31:35.330Z",
+      "updated": "2026-12-03T17:51:40.023Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-02T08:39:19.763Z",
+      "updated": "2026-12-04T07:41:45.835Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-03T06:19:08.054Z",
+      "updated": "2026-12-04T06:51:46.714Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-02T22:08:25Z",
+      "updated": "2026-12-03T21:52:35Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1855,7 +1855,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-02T23:44:53.100Z",
+      "updated": "2026-12-04T02:48:51.243Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1931,7 +1931,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-02T08:11:39Z",
+      "updated": "2026-12-03T12:49:25Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-02T16:23:35.436Z",
+      "updated": "2026-12-03T20:39:44.661Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2068,7 +2068,33 @@
       "sourceKeys": [
         "vercel:prj_BfeCMCt1KisQ71rYlPoSrkMcN0aO"
       ]
+    },
+    {
+      "id": "p_mycalendar-sync",
+      "url": "https://mycalendar-sync.vercel.app",
+      "title": "Mycalendar Sync",
+      "tag": "Vercel",
+      "desc": "Live on Vercel & GitHub · updated 2026-12-04.",
+      "group": "dev",
+      "icon": "brand-typescript",
+      "color": "#4dd0e1",
+      "locked": false,
+      "faded": false,
+      "repo": "https://github.com/booluckgmie/mycalendar-sync",
+      "platforms": [
+        "vercel",
+        "github"
+      ],
+      "updated": "2026-12-04T06:03:59.529Z",
+      "thumbUrl": "",
+      "newTab": true,
+      "size": "",
+      "auto": true,
+      "sourceKeys": [
+        "vercel:prj_aAVyrSsRIJh3RTT8AVXe5GWKTYUW",
+        "github:mycalendar-sync"
+      ]
     }
   ],
-  "_synced": "2026-12-03T07:34:05.734Z"
+  "_synced": "2026-12-04T07:58:40.606Z"
 }
