@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-04T22:59:03.980Z",
+      "updated": "2026-12-05T22:35:20.789Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-05T16:19:02.412Z",
+      "updated": "2026-12-06T03:53:04.021Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-05T19:31:29.977Z",
+      "updated": "2026-12-06T06:40:16.468Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-05T19:34:38Z",
+      "updated": "2026-12-06T01:18:00Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-05T02:35:30.192Z",
+      "updated": "2026-12-06T01:50:30.766Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2094,7 +2094,31 @@
         "vercel:prj_aAVyrSsRIJh3RTT8AVXe5GWKTYUW",
         "github:mycalendar-sync"
       ]
+    },
+    {
+      "id": "p_congkak-nusantara",
+      "url": "https://congkak-nusantara.vercel.app",
+      "title": "Congkak Nusantara",
+      "tag": "Vercel",
+      "desc": "Live on Vercel · updated 2026-12-06.",
+      "group": "dev",
+      "icon": "",
+      "color": "#4dd0e1",
+      "locked": false,
+      "faded": false,
+      "repo": "",
+      "platforms": [
+        "vercel"
+      ],
+      "updated": "2026-12-06T03:07:26.621Z",
+      "thumbUrl": "",
+      "newTab": true,
+      "size": "",
+      "auto": true,
+      "sourceKeys": [
+        "vercel:prj_tc3YvAFlsVUhTT84GEjnQ83arYb2"
+      ]
     }
   ],
-  "_synced": "2026-12-05T20:35:07.242Z"
+  "_synced": "2026-12-06T07:40:48.416Z"
 }
