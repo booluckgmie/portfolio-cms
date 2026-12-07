@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-05T22:35:20.789Z",
+      "updated": "2026-12-06T22:37:53.278Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-06T13:05:52Z",
+      "updated": "2026-12-07T03:11:01.927Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1362,7 +1362,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-04T17:42:02.847Z",
+      "updated": "2026-12-07T03:43:19.044Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-06T18:16:50.926Z",
+      "updated": "2026-12-07T07:10:10.151Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-06T18:19:37Z",
+      "updated": "2026-12-07T00:43:40Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-06T01:50:30.766Z",
+      "updated": "2026-12-07T02:10:48.719Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2110,7 +2110,7 @@
       "platforms": [
         "vercel"
       ],
-      "updated": "2026-12-06T03:07:26.621Z",
+      "updated": "2026-12-07T03:37:12.186Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2120,5 +2120,5 @@
       ]
     }
   ],
-  "_synced": "2026-12-06T20:36:40.390Z"
+  "_synced": "2026-12-07T08:22:35.986Z"
 }
