@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-09T01:38:50.640Z",
+      "updated": "2026-12-10T06:05:57.148Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T16:14:49.464Z",
+      "updated": "2026-12-10T06:41:59.889Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1362,7 +1362,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-07T03:43:19.044Z",
+      "updated": "2026-12-10T04:25:00.536Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p_sharecode",
-      "url": "https://bursamy-my-ketapang.vercel.app",
+      "url": "https://bursamy.vercel.app",
       "title": "Sharecode",
       "tag": "Vercel",
       "desc": "Share-code web app.",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T21:44:56.812Z",
+      "updated": "2026-12-10T21:54:18.643Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T21:49:37Z",
+      "updated": "2026-12-10T10:04:56Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1855,7 +1855,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T14:07:43.940Z",
+      "updated": "2026-12-10T16:18:35.745Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1881,7 +1881,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T15:12:22.923Z",
+      "updated": "2026-12-10T21:44:22.661Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T17:58:42.769Z",
+      "updated": "2026-12-10T19:47:05.522Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-09T12:09:51.827Z",
+      "updated": "2026-12-10T19:08:10.215Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2118,7 +2118,59 @@
       "sourceKeys": [
         "vercel:prj_tc3YvAFlsVUhTT84GEjnQ83arYb2"
       ]
+    },
+    {
+      "id": "p_licenseguard-ops",
+      "url": "https://licenseguard-ops.vercel.app",
+      "title": "Licenseguard Ops",
+      "tag": "Vercel",
+      "desc": "Live on Vercel & GitHub · updated 2026-12-10.",
+      "group": "dev",
+      "icon": "sparkles",
+      "color": "#4dd0e1",
+      "locked": false,
+      "faded": false,
+      "repo": "https://github.com/booluckgmie/licenseguard-ops",
+      "platforms": [
+        "vercel",
+        "github"
+      ],
+      "updated": "2026-12-10T09:02:04.427Z",
+      "thumbUrl": "",
+      "newTab": true,
+      "size": "",
+      "auto": true,
+      "sourceKeys": [
+        "vercel:prj_Tx00UpTuEYLl0cpryhaGvjRvfAAk",
+        "github:licenseguard-ops"
+      ]
+    },
+    {
+      "id": "p_elevatenxs",
+      "url": "https://elevatenxs.vercel.app",
+      "title": "Elevatenxs",
+      "tag": "Vercel",
+      "desc": "Live on Vercel & GitHub · updated 2026-12-10.",
+      "group": "dev",
+      "icon": "",
+      "color": "#4dd0e1",
+      "locked": false,
+      "faded": false,
+      "repo": "https://github.com/booluckgmie/elevatenxs",
+      "platforms": [
+        "vercel",
+        "github"
+      ],
+      "updated": "2026-12-10T08:17:34.797Z",
+      "thumbUrl": "",
+      "newTab": true,
+      "size": "",
+      "auto": true,
+      "sourceKeys": [
+        "vercel:prj_PBttcoZmB4CTVT8XYOmXL0iDqKNK",
+        "github:elevatenxs"
+      ]
     }
   ],
-  "_synced": "2026-12-10T03:11:34.771Z"
+  "_synced": "2026-12-10T22:54:25.835Z"
 }
