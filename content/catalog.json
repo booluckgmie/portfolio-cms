@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-10T06:05:57.148Z",
+      "updated": "2026-12-11T07:57:57.671Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T06:41:59.889Z",
+      "updated": "2026-12-11T14:29:27.891Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p_sharecode",
-      "url": "https://bursamy.vercel.app",
+      "url": "https://bursamy-my-ketapang.vercel.app",
       "title": "Sharecode",
       "tag": "Vercel",
       "desc": "Share-code web app.",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T21:54:18.643Z",
+      "updated": "2026-12-11T14:19:34.073Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T10:04:56Z",
+      "updated": "2026-12-11T03:57:12Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1881,7 +1881,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T21:44:22.661Z",
+      "updated": "2026-12-11T09:55:15.130Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1931,7 +1931,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T01:04:14Z",
+      "updated": "2026-12-11T03:45:01Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T19:08:10.215Z",
+      "updated": "2026-12-11T11:19:32.130Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2035,7 +2035,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-11-25T08:29:13Z",
+      "updated": "2026-12-11T04:32:09.280Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2135,7 +2135,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T09:02:04.427Z",
+      "updated": "2026-12-11T07:16:23.321Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2147,12 +2147,12 @@
     },
     {
       "id": "p_elevatenxs",
-      "url": "https://elevatenxs.vercel.app",
+      "url": "https://www.elevatenxs.com",
       "title": "Elevatenxs",
       "tag": "Vercel",
       "desc": "Live on Vercel & GitHub · updated 2026-12-10.",
       "group": "dev",
-      "icon": "",
+      "icon": "brand-typescript",
       "color": "#4dd0e1",
       "locked": false,
       "faded": false,
@@ -2161,7 +2161,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-10T08:17:34.797Z",
+      "updated": "2026-12-11T03:02:40.232Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2172,5 +2172,5 @@
       ]
     }
   ],
-  "_synced": "2026-12-10T22:54:25.835Z"
+  "_synced": "2026-12-11T15:14:45.828Z"
 }
