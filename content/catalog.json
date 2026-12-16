@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-15T13:20:18.565Z",
+      "updated": "2026-12-16T07:37:13Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-14T22:11:36.808Z",
+      "updated": "2026-12-16T07:58:40.370Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-15T10:45:16.131Z",
+      "updated": "2026-12-16T06:28:30.671Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-15T05:45:12Z",
+      "updated": "2026-12-16T01:38:17Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1855,7 +1855,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-14T16:46:29.737Z",
+      "updated": "2026-12-15T21:07:26.193Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1931,7 +1931,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-15T07:54:13Z",
+      "updated": "2026-12-16T05:24:22Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-14T20:59:48.586Z",
+      "updated": "2026-12-15T16:08:23.721Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-15T03:00:35.266Z",
+      "updated": "2026-12-16T00:02:19.907Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2172,5 +2172,5 @@
       ]
     }
   ],
-  "_synced": "2026-12-15T13:59:55.141Z"
+  "_synced": "2026-12-16T08:38:38.001Z"
 }
