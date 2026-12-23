@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-22T21:14:02Z",
+      "updated": "2026-12-23T21:03:12Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-23T09:45:52.302Z",
+      "updated": "2026-12-23T22:45:06.510Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p_sharecode",
-      "url": "https://bursamy.vercel.app",
+      "url": "https://bursamy-my-ketapang.vercel.app",
       "title": "Sharecode",
       "tag": "Vercel",
       "desc": "Share-code web app.",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-23T13:17:54.111Z",
+      "updated": "2026-12-23T19:33:20.086Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-23T10:59:26Z",
+      "updated": "2026-12-23T18:15:49Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1931,7 +1931,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-22T17:40:39Z",
+      "updated": "2026-12-23T17:31:49Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-23T11:06:12.314Z",
+      "updated": "2026-12-23T19:29:51.287Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2135,7 +2135,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-11T07:16:23.321Z",
+      "updated": "2026-12-23T16:12:32.146Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2161,7 +2161,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-11T03:02:40.232Z",
+      "updated": "2026-12-23T16:00:55.123Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2172,5 +2172,5 @@
       ]
     }
   ],
-  "_synced": "2026-12-23T13:55:21.226Z"
+  "_synced": "2026-12-23T23:03:34.579Z"
 }
