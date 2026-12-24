@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-24T03:07:01.114Z",
+      "updated": "2026-12-24T11:18:02.746Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1259,7 +1259,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-23T07:00:59.289Z",
+      "updated": "2026-12-24T07:09:46.203Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a98f454937b380008130d77/screenshot_2026-09-03-04-16-00-0000.webp",
       "newTab": true,
       "size": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p_sharecode",
-      "url": "https://bursamy-my-ketapang.vercel.app",
+      "url": "https://bursamy.vercel.app",
       "title": "Sharecode",
       "tag": "Vercel",
       "desc": "Share-code web app.",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-24T05:29:33.482Z",
+      "updated": "2026-12-24T13:22:16.301Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-24T03:45:15Z",
+      "updated": "2026-12-24T10:58:53Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1855,7 +1855,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-23T08:21:36.224Z",
+      "updated": "2026-12-24T08:11:47.388Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1881,7 +1881,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-24T04:40:45.861Z",
+      "updated": "2026-12-24T11:57:07.743Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-24T02:06:25.756Z",
+      "updated": "2026-12-24T11:05:44.715Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2172,5 +2172,5 @@
       ]
     }
   ],
-  "_synced": "2026-12-24T06:14:10.533Z"
+  "_synced": "2026-12-24T14:03:04.565Z"
 }
