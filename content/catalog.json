@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-25T19:41:40.545Z",
+      "updated": "2026-12-26T05:20:22.053Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-25T20:54:07.048Z",
+      "updated": "2026-12-26T05:47:20Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1749,7 +1749,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-21T10:45:26.751Z",
+      "updated": "2026-12-26T05:11:19.339Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-25T17:57:50Z",
+      "updated": "2026-12-26T03:26:46Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-25T00:27:14.754Z",
+      "updated": "2026-12-26T00:20:51.882Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-25T19:15:37.156Z",
+      "updated": "2026-12-26T01:58:49.579Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2170,7 +2170,33 @@
         "vercel:prj_PBttcoZmB4CTVT8XYOmXL0iDqKNK",
         "github:elevatenxs"
       ]
+    },
+    {
+      "id": "p_docwallet",
+      "url": "https://docwallet-six.vercel.app",
+      "title": "Docwallet",
+      "tag": "Vercel",
+      "desc": "Live on Vercel & GitHub · updated 2026-12-26.",
+      "group": "dev",
+      "icon": "brand-javascript",
+      "color": "#4dd0e1",
+      "locked": false,
+      "faded": false,
+      "repo": "https://github.com/booluckgmie/docwallet",
+      "platforms": [
+        "vercel",
+        "github"
+      ],
+      "updated": "2026-12-26T05:53:08.892Z",
+      "thumbUrl": "",
+      "newTab": true,
+      "size": "",
+      "auto": true,
+      "sourceKeys": [
+        "vercel:prj_wdJM2MJXKfTRkica4XmCc32yHQSU",
+        "github:docwallet"
+      ]
     }
   ],
-  "_synced": "2026-12-25T22:59:23.696Z"
+  "_synced": "2026-12-26T06:00:09.366Z"
 }
