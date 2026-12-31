@@ -323,7 +323,7 @@
       "platforms": [
         "netlify"
       ],
-      "updated": "2026-12-29T22:00:30.321Z",
+      "updated": "2026-12-30T21:48:14.123Z",
       "sourceKeys": [
         "netlify:0f749b3a-35ce-431c-a9f5-943c93673698",
         "github:malaysia-mobility-dashboard"
@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-30T15:57:40.078Z",
+      "updated": "2026-12-31T02:22:34.873Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-30T18:04:32.860Z",
+      "updated": "2026-12-31T05:39:58.432Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1525,7 +1525,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-30T15:55:06.986Z",
+      "updated": "2026-12-31T06:29:10.257Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a07f40eeaf8e773654cc210/screenshot_2026-05-16-04-35-29-0000.webp",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-30T18:08:57Z",
+      "updated": "2026-12-31T00:11:39Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1957,7 +1957,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-30T01:26:56.119Z",
+      "updated": "2026-12-31T01:12:29.348Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-30T17:29:44.182Z",
+      "updated": "2026-12-31T00:16:33.366Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2196,7 +2196,33 @@
         "vercel:prj_wdJM2MJXKfTRkica4XmCc32yHQSU",
         "github:docwallet"
       ]
+    },
+    {
+      "id": "p_napic-api",
+      "url": "https://napic-api.vercel.app",
+      "title": "Napic Api",
+      "tag": "Vercel",
+      "desc": "Live on Vercel & GitHub · updated 2026-12-31.",
+      "group": "dev",
+      "icon": "brand-python",
+      "color": "#4dd0e1",
+      "locked": false,
+      "faded": false,
+      "repo": "https://github.com/booluckgmie/napic-api",
+      "platforms": [
+        "vercel",
+        "github"
+      ],
+      "updated": "2026-12-31T04:08:16.339Z",
+      "thumbUrl": "",
+      "newTab": true,
+      "size": "",
+      "auto": true,
+      "sourceKeys": [
+        "vercel:prj_EAfm7xs2h6AxS91S7RwQTx5uQ9eF",
+        "github:napic-api"
+      ]
     }
   ],
-  "_synced": "2026-12-30T19:37:59.468Z"
+  "_synced": "2026-12-31T06:33:37.051Z"
 }
