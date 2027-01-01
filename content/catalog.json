@@ -1130,7 +1130,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2027-01-01T00:12:01.803Z",
+      "updated": "2027-01-01T16:36:05.802Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a96924872af99000805d142/screenshot_2026-09-01-08-52-44-0000.webp",
       "newTab": true,
       "size": "",
@@ -1259,7 +1259,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-31T07:50:11.855Z",
+      "updated": "2027-01-01T08:04:04.832Z",
       "thumbUrl": "https://d33wubrfki0l68.cloudfront.net/6a98f454937b380008130d77/screenshot_2026-09-03-04-16-00-0000.webp",
       "newTab": true,
       "size": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "p_sharecode",
-      "url": "https://bursamy-my-ketapang.vercel.app",
+      "url": "https://bursamy.vercel.app",
       "title": "Sharecode",
       "tag": "Vercel",
       "desc": "Share-code web app.",
@@ -1390,7 +1390,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2027-01-01T05:58:51.007Z",
+      "updated": "2027-01-01T14:37:47.405Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1749,7 +1749,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-31T14:56:23.465Z",
+      "updated": "2027-01-01T15:19:47.084Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1803,7 +1803,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2027-01-01T02:14:37Z",
+      "updated": "2027-01-01T18:35:35Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1855,7 +1855,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-31T08:55:26.445Z",
+      "updated": "2027-01-01T09:12:41.052Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1931,7 +1931,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-31T18:01:57Z",
+      "updated": "2027-01-01T18:25:09Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -1983,7 +1983,7 @@
         "vercel",
         "github"
       ],
-      "updated": "2026-12-31T07:35:40.781Z",
+      "updated": "2027-01-01T17:50:17.687Z",
       "thumbUrl": "",
       "newTab": true,
       "size": "",
@@ -2224,5 +2224,5 @@
       ]
     }
   ],
-  "_synced": "2027-01-01T07:02:32.807Z"
+  "_synced": "2027-01-01T19:55:53.114Z"
 }
